@@ -1,0 +1,18 @@
+# Qt Creator / CMake 构建产物
+build/
+build-*/
+CMakeFiles/
+CMakeCache.txt
+*.user
+*.user.*
+*.autosave
+.qtc_clangd/
+
+# 编辑器
+.vscode/
+
+# 编译产物
+*.obj
+*.exe
+*.pdb
+*.ilk
