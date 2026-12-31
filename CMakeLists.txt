@@ -11,7 +11,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 find_package(QT NAMES Qt6 Qt5 REQUIRED COMPONENTS Widgets)
 find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Widgets)
-find_package(Qt6 REQUIRED COMPONENTS Widgets WebEngineWidgets)
+find_package(Qt6 REQUIRED COMPONENTS Widgets WebEngineWidgets WebChannel)
 
 set(PROJECT_SOURCES
         main.cpp
@@ -20,6 +20,8 @@ set(PROJECT_SOURCES
         map.qrc
         webpage.h
         webpage.cpp
+        bridge.h
+        bridge.cpp
 )
 
 if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
@@ -48,6 +50,7 @@ endif()
 target_link_libraries(GisClientLite PRIVATE
     Qt6::Widgets
     Qt6::WebEngineWidgets
+    Qt6::WebChannel
 )
 
 set_target_properties(GisClientLite PROPERTIES

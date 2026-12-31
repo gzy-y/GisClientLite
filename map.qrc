@@ -1,6 +1,7 @@
-<RCC version="1.0">
+<RCC>
     <qresource prefix="/">
         <file>web/map.html</file>
         <file>web/map.js</file>
+        <file>web/qwebchannel.js</file>
     </qresource>
 </RCC>
